@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visita Operacional | checklist de lojas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="logo">VO</div>
+  <div>
+    <h1>Visita Operacional</h1>
+    <div class="sub">Checklist de lojas com nota estruturada</div>
+  </div>
+  <span class="selo">demonstração com dados fictícios</span>
+</header>
+
+<main class="conteudo">
+
+  <!-- Tela 1: seleção de unidade -->
+  <section class="tela" id="tela-lojas">
+    <h2>Selecione a unidade</h2>
+    <p class="descricao">A visita percorre o checklist da loja e gera a nota na hora, com relatório pronto para o time.</p>
+    <div class="grade-lojas" id="grade-lojas"></div>
+  </section>
+
+  <!-- Tela 2: checklist -->
+  <section class="tela" id="tela-checklist">
+    <div class="barra-visita">
+      <div class="linha">
+        <button class="btn-voltar" id="btn-voltar">← Unidades</button>
+        <span class="loja-atual" id="loja-atual"></span>
+        <span class="progresso-texto" id="progresso-texto"></span>
+      </div>
+      <div class="trilha-progresso"><div class="barra-progresso" id="barra-progresso"></div></div>
+    </div>
+    <div id="area-pilares"></div>
+  </section>
+
+  <!-- Tela 3: resultado -->
+  <section class="tela" id="tela-resultado">
+    <div class="grade-resultado">
+      <div class="painel-nota">
+        <div class="anel" id="anel"><div class="miolo">
+          <div class="valor" id="nota-geral"></div>
+          <div class="rotulo">nota geral</div>
+        </div></div>
+        <div class="resumo">
+          <h2 id="resultado-loja"></h2>
+          <span class="chip" id="chip-status"></span>
+          <div class="meta-linha">Itens "não se aplica" ficam fora do cálculo. Perguntas têm peso por gravidade.</div>
+        </div>
+      </div>
+
+      <div class="cartao" id="cartao-pilares">
+        <h3>Nota por pilar</h3>
+        <div id="resultado-pilares"></div>
+      </div>
+
+      <div class="cartao" id="cartao-nc">
+        <h3>Itens não conformes</h3>
+        <div id="resultado-nc"></div>
+      </div>
+
+      <div class="cartao" id="cartao-evolucao">
+        <h3>Evolução da loja</h3>
+        <div class="grafico-historico" id="resultado-historico"></div>
+        <div class="delta" id="resultado-delta"></div>
+      </div>
+    </div>
+
+    <div class="acoes-resultado">
+      <button class="btn-principal" id="btn-copiar">Copiar relatório para o time</button>
+      <button class="btn-secundario" id="btn-nova-visita">Nova visita</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="rodape-acoes" id="rodape" style="display:none">
+  <div class="interno">
+    <span class="dica">Só para conhecer? <button id="btn-exemplo">Preencher com uma visita de exemplo</button></span>
+    <button class="btn-principal" id="btn-concluir">Concluir visita</button>
+  </div>
+</div>
+
+<div class="aviso-flutuante" id="aviso"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

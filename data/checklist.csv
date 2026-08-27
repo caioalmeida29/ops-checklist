@@ -1,0 +1,13 @@
+id,pilar,pergunta,peso
+A1,Atendimento,Equipe uniformizada e identificada,1
+A2,Atendimento,Tempo de espera dentro do padrão,2
+A3,Atendimento,Cliente recebido na entrada,1
+L1,Limpeza,Salão limpo e organizado,2
+L2,Limpeza,Banheiro limpo e abastecido,2
+L3,Limpeza,Área externa e fachada limpas,1
+E1,Estrutura,Iluminação 100% funcionando,1
+E2,Estrutura,Mobiliário sem avarias,1
+E3,Estrutura,Letreiro sem defeito,1
+P1,Processos,Checklist de abertura preenchido,2
+P2,Processos,Estoque mínimo conferido,1
+P3,Processos,Cardápio de delivery ativo no horário,1
