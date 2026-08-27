@@ -5,6 +5,10 @@ estruturada. Quem visita responde o checklist no celular ou no computador, a
 nota sai na hora, os problemas ficam registrados com observação e a evolução
 da loja vira histórico.
 
+**[▶ Ver demonstração ao vivo](https://caioalmeida29.github.io/ops-checklist/app/)**
+(abre no navegador, nada para instalar; o atalho "visita de exemplo" leva ao
+resultado em 2 cliques)
+
 ## O problema que resolve
 
 No processo manual, as informações da visita ficavam dispersas e era mais
@@ -38,9 +42,11 @@ relatório pronto para o time.
 - Interface responsiva para uso em desktop e celular.
 - O checklist é configuração (perguntas, pilares, pesos), não código.
 
-## Experimente (2 cliques, sem instalar nada)
+## Experimente (sem instalar nada)
 
-Abra `app/index.html` no navegador (dois cliques no arquivo; funciona offline).
+- **Online:** [demonstração ao vivo](https://caioalmeida29.github.io/ops-checklist/app/).
+- **Local:** clone o repositório e abra `app/index.html` no navegador (dois
+  cliques no arquivo; funciona offline).
 
 Dentro da visita, o atalho "Preencher com uma visita de exemplo" completa o
 checklist e leva direto ao resultado.
