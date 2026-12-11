@@ -1,5 +1,7 @@
 # Visita Operacional
 
+[![testes](https://github.com/caioalmeida29/ops-checklist/actions/workflows/testes.yml/badge.svg)](https://github.com/caioalmeida29/ops-checklist/actions/workflows/testes.yml)
+
 Ferramenta que transforma a visita operacional a uma loja em informação
 estruturada. Quem visita responde o checklist no celular ou no computador, a
 nota sai na hora, os problemas ficam registrados com observação e a evolução
